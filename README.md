@@ -14,3 +14,28 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# Product Table React App
+
+## Live Demo
+https://your-vercel-link.vercel.app
+
+## Tech Stack
+- React (Vite)
+- JavaScript (ES6+)
+- DummyJSON API
+
+## Features
+- Fetch and display products
+- Editable product title
+- Row deletion
+- Dynamic dropdown filters
+- Reset filters
+- Loading and error states
+
+## Setup
+npm install
+npm run dev
+
+## Deployment
+Deployed on Vercel
